@@ -1,4 +1,3 @@
-[ue5_ai_prototype_orchestrator_readme.md](https://github.com/user-attachments/files/35926423/ue5_ai_prototype_orchestrator_readme.md)
 # UE5 AI Prototype Orchestrator
 
 A desktop GUI application and Unreal Engine 5 integration pipeline built to **shorten the time and lower the cost of creating a playable video game prototype**—not to generate a finished, shippable game on its own.
